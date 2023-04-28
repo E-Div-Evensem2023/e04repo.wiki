@@ -1,6 +1,6 @@
 |sl.no|Name|Address|Hobbies|Contact|photo|
 |----|----|----|----|----|----|
-|01|Goureesh Hiremath|Hebbal|Watching anime|9902434746|<img scr="
+|01|Goureesh Hiremath|Hebbal|Watching anime|9902434746|<img src="https://github.com/E-Div-Evensem2023/e04repo/blob/main/WhatsApp%20Image%202023-04-22%20at%201.25.59%20PM.jpeg" height=200px/>|
 |02|Numa Madiwali|Belagavi|Reading|9483249172|
 |03|Seemataj Tamboli |Raibag|Playing badminton|9606645794|
 |04|Om Humbarwadi|Chandgad|Playing Football|7249225607|
